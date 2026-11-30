@@ -2,6 +2,40 @@
 
 主啟動器請由 [Google Play](https://play.google.com/store/apps/details?id=com.dxcar.launcher) 取得；Root 輔助 App APK 請見 [Releases](https://github.com/dx9901mk5/DX-Car-Launcher/releases)。
 
+## [root-helper-v1.5.0](https://github.com/dx9901mk5/DX-Car-Launcher/releases/tag/root-helper-v1.5.0) · 2026-11-30
+
+### DX-Car Root 輔助 App v1.5.0 (versionCode 17)
+
+### 更新重點 / What's New
+- **📞 Gemini 撥號接手（實驗功能，預設關閉）**：安裝 Magisk 模組 `dxcar_dial`，讓沒有撥號系統的車機宣告具備電話功能，讓 Gemini 發出的撥號指令可由 DX-Car Launcher 轉給配對手機撥出。開啟或關閉後需重新開機。
+
+> ⚠️ **尚未經實車驗證**：不保證 Gemini 會因此願意撥號；修改系統功能旗標也可能造成開機異常。啟用前請先備份原廠 boot 映像。若開機卡住，模組設計為下次開機自行停用（此保護同樣未經實機驗證），也可用 Magisk 安全模式停用。
+
+- **Experimental, off by default, not yet verified on hardware**: a Magisk module declaring telephony features so car assistants can hand calls to DX-Car Launcher. Back up your stock boot image first; Magisk safe mode disables the module.
+
+## [v1.9.7](https://github.com/dx9901mk5/DX-Car-Launcher/releases/tag/v1.9.7) · 2026-11-30
+
+### DX-Car Launcher v1.9.7 (Play Store VersionCode 56)
+
+### 更新重點 / What's New
+1. **來電顯示修正**：聯絡人姓名／號碼不再被其他通知清除，或被撥號器的狀態文字蓋掉。
+2. **手機端「連上指定藍牙時自動開啟 App」**（預設關閉；需「顯示在其他應用程式上層」權限，否則只跳通知）。
+3. **手機端開啟 App 時限時搜尋指定車機藍牙**（最長 2 分鐘，逾時停止以省電）。
+4. **車機設定新增「Gemini 撥號接手」說明與開關**（需 Root 與輔助 App v1.5.0，預設關閉）。
+5. 設定備份不再包含 API 金鑰。
+
+- Fixed caller name/number being cleared or overwritten.
+- Optional auto-open of the phone app when a chosen Bluetooth device connects; time-limited search on open.
+- New Gemini dialing switch (requires Root and Root Helper v1.5.0, off by default).
+- Settings backups no longer include the API key.
+
+---
+
+### 📲 Google Play 下載與封閉測試連結
+1. **加入測試群組**：https://groups.google.com/g/dx-file-manager-testers
+2. **成為測試人員**：https://play.google.com/apps/testing/com.dxcar.launcher
+3. **Google Play 下載**：https://play.google.com/store/apps/details?id=com.dxcar.launcher
+
 ## [v1.9.6](https://github.com/dx9901mk5/DX-Car-Launcher/releases/tag/v1.9.6) · 2026-11-29
 
 ### DX-Car Launcher v1.9.6 (Play Store VersionCode 55)
