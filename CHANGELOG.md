@@ -2,7 +2,24 @@
 
 主啟動器請由 [Google Play](https://play.google.com/store/apps/details?id=com.dxcar.launcher) 取得；Root 輔助 App APK 請見 [Releases](https://github.com/dx9901mk5/DX-Car-Launcher/releases)。
 
+## [root-helper-v1.5.1](https://github.com/dx9901mk5/DX-Car-Launcher/releases/tag/root-helper-v1.5.1) · 2026-12-01
+
+### DX-Car Root 輔助 App v1.5.1 (versionCode 18)
+
+### 更新重點 / What's New
+1. **右側可觸控拖曳的捲動條**：車機螢幕滑不動時，可直接拖右側捲動條。
+2. **移除「Gemini 撥號接手」模組功能**：實車查核後確認它沒有作用（車機本來就宣告具備電話功能），且可能造成開機卡住。裝過 v1.5.0 模組者，首頁會出現「移除舊版撥號模組」按鈕，請移除後重新開機。
+3. **有線 USB 電腦投影模式**：開啟前新增警告；關閉時會還原原本的 USB 設定。
+
+> ⚠️ 有線 USB 電腦投影模式目前仍有異常回報（原車螢幕停住不動），建議改用無線偵錯 (:5555)。
+
+- Draggable scrollbar on the right edge.
+- Removed the v1.5.0 dial takeover module (ineffective and could stall boot); a removal button appears if it is installed.
+- Wired USB PC mode now warns before enabling and restores USB settings when disabled. It still has open issues; prefer wireless debugging.
+
 ## [root-helper-v1.5.0](https://github.com/dx9901mk5/DX-Car-Launcher/releases/tag/root-helper-v1.5.0) · 2026-11-30
+
+> ⚠️ 本版的「Gemini 撥號接手」請勿啟用，已於 v1.5.1 移除。
 
 ### DX-Car Root 輔助 App v1.5.0 (versionCode 17)
 
