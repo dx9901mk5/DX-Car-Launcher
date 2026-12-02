@@ -2,6 +2,17 @@
 
 主啟動器請由 [Google Play](https://play.google.com/store/apps/details?id=com.dxcar.launcher) 取得；Root 輔助 App APK 請見 [Releases](https://github.com/dx9901mk5/DX-Car-Launcher/releases)。
 
+## [root-helper-v1.5.4](https://github.com/dx9901mk5/DX-Car-Launcher/releases/tag/root-helper-v1.5.4) · 2026-12-02
+
+### DX-Car Root 輔助 App v1.5.4 (versionCode 21)
+
+### 更新重點 / What's New
+1. **方案 B 視窗不再超出螢幕底部**：有狀態列的車機上，右側 Dock 與 App 底部選單不會再被切掉。
+2. **新增「小工具清單修復」**：有些車機的系統只登錄少數 App 的小工具，按「立即修復」讓系統重新讀取，所有 App 的小工具就能加入第 0 介面。可選擇開機後自動修復（預設關閉，自動修復尚未經實機驗證）。
+
+- Plan B windows no longer run off the bottom of the screen on boxes with a status bar.
+- New Widget Registry Repair makes the system re-read every app's widgets. The optional run-on-boot switch is off by default and not yet verified on hardware.
+
 ## [root-helper-v1.5.1](https://github.com/dx9901mk5/DX-Car-Launcher/releases/tag/root-helper-v1.5.1) · 2026-12-01
 
 ### DX-Car Root 輔助 App v1.5.1 (versionCode 18)
