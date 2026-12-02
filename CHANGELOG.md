@@ -2,6 +2,23 @@
 
 主啟動器請由 [Google Play](https://play.google.com/store/apps/details?id=com.dxcar.launcher) 取得；Root 輔助 App APK 請見 [Releases](https://github.com/dx9901mk5/DX-Car-Launcher/releases)。
 
+## [root-helper-v1.5.6](https://github.com/dx9901mk5/DX-Car-Launcher/releases/tag/root-helper-v1.5.6) · 2026-12-02
+
+### DX-Car Root 輔助 App v1.5.6 (versionCode 23)
+
+### 更新重點 / What's New
+1. **方案 B 視窗不再有系統標題列**：地圖與媒體欄上方那排返回／最小化／關閉按鈕消失，視窗填滿到螢幕最上緣（Android 13 以上；較舊系統維持原本方式）。
+2. **新增「車機撥號轉由手機撥出」（實驗功能，預設關閉）**：沒有 SIM 卡的車機上，Gemini 說要撥電話會被系統擋下。開啟後，號碼會交給已連線 DX-Car 的手機撥出。緊急電話請直接用手機撥打。
+3. **修正方案 B 回到啟動器時的視窗問題**：不再重新啟動地圖等 App；在 Dock 點地圖會回到第一介面，不會把地圖移到右側。
+4. **移除「有線 USB 電腦投影模式」**：此功能在部分車機會讓原車螢幕停住。若舊版曾開啟，開啟輔助 App 時會自動關閉並還原。
+5. 修正重新開啟輔助 App 時，「開機後恢復無障礙服務」等開關顯示成關閉的問題。
+
+- Plan B panes no longer show the system caption bar and now reach the top edge (Android 13+).
+- New experimental "relay box calls to the phone" switch (off by default): lets Gemini place calls on a SIM-less box through the linked phone. Use the phone directly for emergency calls.
+- Returning to the launcher in Plan B no longer restarts Maps or other apps; tapping Maps in the Dock restores page 1.
+- Removed the wired USB PC projection mode; it is switched off automatically if an older version left it on.
+- Switch states now load correctly when the helper is reopened.
+
 ## [root-helper-v1.5.5](https://github.com/dx9901mk5/DX-Car-Launcher/releases/tag/root-helper-v1.5.5) · 2026-12-02
 
 ### DX-Car Root 輔助 App v1.5.5 (versionCode 22)

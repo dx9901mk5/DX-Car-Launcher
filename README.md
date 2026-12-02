@@ -41,7 +41,7 @@ Follow these **3 steps** to join the closed test and install directly from Googl
 > - **繁體中文**：主啟動器 Play 版完全不含 Root (`su`) 邏輯。若您的車機已取得 Root（例如 Magisk），可單獨安裝本 **DX-Car Root 輔助 App**（`com.dxcar.roothelper`），啟動器偵測到輔助 App 後即解鎖「方案 B」選項。輔助 App 內建 **GitHub 自動檢查與下載更新**、一鍵產生車機診斷 Log 寄送 `dx9901mk5@gmail.com`、60Hz 能力檢測與設定、方案 B 介面客製化（UI 0/1/2 與 Dock 常駐右移不重疊）及原廠 OTA App 攔截。  
 > - **English**: The Play Store version of `DX-Car Launcher` contains zero root (`su`) code. On rooted head units (e.g., Magisk), install the standalone **DX-Car Root Helper APK** from GitHub Releases to unlock Plan B features, automatic GitHub self-updates, 60Hz feasibility checks, diagnostic log export to `dx9901mk5@gmail.com`, and OEM OTA interception.
 
-- 👉 **GitHub 輔助 APK 下載 / Download Root Helper APK**：[github.com/dx9901mk5/DX-Car-Launcher/releases](https://github.com/dx9901mk5/DX-Car-Launcher/releases)（請下載 `DX-Car-Root-Helper-v*.apk`，目前最新 `v1.5.5`）
+- 👉 **GitHub 輔助 APK 下載 / Download Root Helper APK**：[github.com/dx9901mk5/DX-Car-Launcher/releases](https://github.com/dx9901mk5/DX-Car-Launcher/releases)（請下載 `DX-Car-Root-Helper-v*.apk`，目前最新 `v1.5.6`）
 - 📌 本 GitHub 僅發布更新說明與輔助 App APK，不提供原始碼。 / This repository publishes release notes and the Root Helper APK only; no source code.
 
 ---
