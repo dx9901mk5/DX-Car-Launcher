@@ -2,6 +2,15 @@
 
 主啟動器請由 [Google Play](https://play.google.com/store/apps/details?id=com.dxcar.launcher) 取得；Root 輔助 App APK 請見 [Releases](https://github.com/dx9901mk5/DX-Car-Launcher/releases)。
 
+## [root-helper-v1.5.5](https://github.com/dx9901mk5/DX-Car-Launcher/releases/tag/root-helper-v1.5.5) · 2026-12-02
+
+### DX-Car Root 輔助 App v1.5.5 (versionCode 22)
+
+### 更新重點 / What's New
+1. **新增「開機後恢復 DX-Car 無障礙服務」**：有些車機的原廠程式每次開機都會清掉其他 App 的無障礙授權，造成返回鍵、Dock 與手勢失效。開啟後，每次開機約一分鐘內會自動把 DX-Car 加回去。預設關閉，請在總覽頁開啟；只恢復 DX-Car，不影響其他服務。已在車機盒上重開機驗證。
+
+- New "restore DX-Car accessibility after boot" switch, for boxes whose stock app clears other apps' accessibility services on every boot. It is off by default, only re-adds DX-Car, and was verified across a reboot on a car box.
+
 ## [root-helper-v1.5.4](https://github.com/dx9901mk5/DX-Car-Launcher/releases/tag/root-helper-v1.5.4) · 2026-12-02
 
 ### DX-Car Root 輔助 App v1.5.4 (versionCode 21)
