@@ -2,6 +2,23 @@
 
 主啟動器請由 [Google Play](https://play.google.com/store/apps/details?id=com.dxcar.launcher) 取得；Root 輔助 App APK 請見 [Releases](https://github.com/dx9901mk5/DX-Car-Launcher/releases)。
 
+## [root-helper-v1.5.8](https://github.com/dx9901mk5/DX-Car-Launcher/releases/tag/root-helper-v1.5.8) · 2026-12-03
+
+### DX-Car Root 輔助 App v1.5.8 (versionCode 25)
+
+### 更新重點 / What's New
+1. **方案 B 換頁與左右交換更順**：搭配主程式 v1.9.17，換頁時整頁跟著手指滑動，交換時以實際畫面滑動換位。為此輔助 App 會以 Root 擷取螢幕畫面，只交給簽章相符的 DX-Car 主程式，只留在記憶體，不存檔也不上傳。
+2. **視窗切換更快**：視窗先調整好大小再一起帶到前面；切換介面時不再改變地圖視窗大小，避免地圖重新載入。
+3. **預先開啟第二介面的 App**：第一次進入方案 B 時先在後面開好（預設為 YouTube），切換時不必等待啟動。
+4. **方案 B 常駐 Dock 改為預設開啟**：更新後會自動開啟一次，切換方案也不會關閉；可在「方案 B」頁關閉。
+5. **小工具清單修復改用新方法**：舊方法重複執行時沒有作用。若已開啟「開機後自動修復」，請打開一次輔助 App 以更新設定。開機自動修復尚未經重開機驗證。
+
+- Plan B page changes follow your finger and swaps slide the real picture (needs launcher v1.9.17). The helper takes screen pictures through root for this; only the genuinely signed DX-Car Launcher can read them, and they stay in memory.
+- Faster window changes; Maps no longer reloads when switching pages.
+- Second-page apps are opened in the background the first time Plan B starts.
+- The permanent Dock is now on by default in Plan B and survives plan switches.
+- Widget registry repair uses a new method that also works on repeated runs. Open the helper once to refresh the run-on-boot script; that part is not yet verified across a reboot.
+
 ## [root-helper-v1.5.6](https://github.com/dx9901mk5/DX-Car-Launcher/releases/tag/root-helper-v1.5.6) · 2026-12-02
 
 ### DX-Car Root 輔助 App v1.5.6 (versionCode 23)
