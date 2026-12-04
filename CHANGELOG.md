@@ -2,6 +2,24 @@
 
 主啟動器請由 [Google Play](https://play.google.com/store/apps/details?id=com.dxcar.launcher) 取得；Root 輔助 App APK 請見 [Releases](https://github.com/dx9901mk5/DX-Car-Launcher/releases)。
 
+## [root-helper-v1.5.9](https://github.com/dx9901mk5/DX-Car-Launcher/releases/tag/root-helper-v1.5.9) · 2026-12-04
+
+### DX-Car Root 輔助 App v1.5.9 (versionCode 26)
+
+### 更新重點 / What's New
+1. **修正從 APP 清單開啟的 App 立刻被關掉**（方案 B，主程式 v1.9.17 以前也適用）。
+2. **分屏捷徑改用盒子內建的可拖動分屏**：適用內建「分屏設定」工具的盒子，需主程式 v1.9.18。離開分屏後，方案 B 的視窗會回到原位。
+3. **第二介面預先開啟更可靠**：YouTube 只在背景執行、沒有視窗時也會先開好。
+4. **供電狀態**：提供主機板電壓與 CPU／GPU 使用率給主程式 v1.9.18，顯示在手機端最下方。盒子沒有電流感測，功率為估算值；供電不穩的提醒門檻尚未在實際供電不足時驗證。
+5. **修正「支援 60Hz」誤判**：改為只讀主螢幕實際提供的模式。
+6. 分屏圖示改為左右並排。
+
+- Apps opened from the app list in Plan B no longer close at once (also with launcher v1.9.17 and older).
+- Split shortcuts use the box's own draggable split screen, on boxes that ship the split tool (needs launcher v1.9.18). Plan B panes return to their place afterwards.
+- Second-page apps are opened in advance more reliably.
+- Supply voltage and CPU/GPU load for the power card on the phone (needs launcher v1.9.18). Watts are an estimate, boxes have no current sensor; the low-voltage warning has not been verified with a weak supply yet.
+- Fixed the wrong "60 Hz supported" result; only the main screen's real modes count.
+
 ## [root-helper-v1.5.8](https://github.com/dx9901mk5/DX-Car-Launcher/releases/tag/root-helper-v1.5.8) · 2026-12-03
 
 ### DX-Car Root 輔助 App v1.5.8 (versionCode 25)
