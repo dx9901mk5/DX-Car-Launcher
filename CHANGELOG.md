@@ -2,6 +2,15 @@
 
 主啟動器請由 [Google Play](https://play.google.com/store/apps/details?id=com.dxcar.launcher) 取得；Root 輔助 App APK 請見 [Releases](https://github.com/dx9901mk5/DX-Car-Launcher/releases)。
 
+## [root-helper-v1.5.12](https://github.com/dx9901mk5/DX-Car-Launcher/releases/tag/root-helper-v1.5.12) · 2026-12-04
+
+### DX-Car Root 輔助 App v1.5.12 (versionCode 29)
+
+### 更新重點 / What's New
+1. **配合主程式 v1.9.20 的方案 B 獨立七天試用**：輔助 App 會記住試用開始時間，主程式重新安裝後仍有效。試用結束後，主程式已買斷即可繼續使用方案 B。
+
+- Supports the separate 7-day Plan B trial of launcher v1.9.20: the helper remembers when the trial began, also after the launcher is installed again. After the trial, Plan B continues with the one-time purchase in the launcher.
+
 ## [root-helper-v1.5.11](https://github.com/dx9901mk5/DX-Car-Launcher/releases/tag/root-helper-v1.5.11) · 2026-12-04
 
 ### DX-Car Root 輔助 App v1.5.11 (versionCode 28)
