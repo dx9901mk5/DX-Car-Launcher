@@ -2,6 +2,19 @@
 
 主啟動器請由 [Google Play](https://play.google.com/store/apps/details?id=com.dxcar.launcher) 取得；Root 輔助 App APK 請見 [Releases](https://github.com/dx9901mk5/DX-Car-Launcher/releases)。
 
+## [root-helper-v1.5.11](https://github.com/dx9901mk5/DX-Car-Launcher/releases/tag/root-helper-v1.5.11) · 2026-12-04
+
+### DX-Car Root 輔助 App v1.5.11 (versionCode 28)
+
+### 更新重點 / What's New
+1. **分屏時常駐 Dock 不再蓋住旁邊的 App**（方案 B，使用盒子內建分屏工具的機型，需主程式 v1.9.19）：App 會縮到 Dock 旁邊，拖動分隔線後重新貼齊。
+2. **分屏開啟更順**：App 還沒執行時會先開好再分屏，不再先黑畫面、跳回 APP 清單才分屏。
+3. 修正在方案 B 頁面上直接開啟分屏時，分屏可能被取消。
+
+- The permanent Dock no longer covers the app next to it in the box's own split screen (Plan B, needs launcher v1.9.19). The app is fitted again after you move the divider.
+- Splits open more smoothly: apps that are not running are started first, without the black screen and the jump back to the app list.
+- Fixed a split opened from a Plan B page sometimes being cancelled.
+
 ## [root-helper-v1.5.10](https://github.com/dx9901mk5/DX-Car-Launcher/releases/tag/root-helper-v1.5.10) · 2026-12-04
 
 ### DX-Car Root 輔助 App v1.5.10 (versionCode 27)
