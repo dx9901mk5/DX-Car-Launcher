@@ -2,6 +2,15 @@
 
 主啟動器請由 [Google Play](https://play.google.com/store/apps/details?id=com.dxcar.launcher) 取得；Root 輔助 App APK 請見 [Releases](https://github.com/dx9901mk5/DX-Car-Launcher/releases)。
 
+## [root-helper-v1.5.10](https://github.com/dx9901mk5/DX-Car-Launcher/releases/tag/root-helper-v1.5.10) · 2026-12-04
+
+### DX-Car Root 輔助 App v1.5.10 (versionCode 27)
+
+### 更新重點 / What's New
+1. **修正開機後第一次分屏會跳回 APP 清單**（方案 B，使用盒子內建分屏工具的機型，需主程式 v1.9.18）。
+
+- Fixed the first split screen after a start ending up behind the launcher's app list (Plan B, boxes with the built-in split tool, needs launcher v1.9.18).
+
 ## [root-helper-v1.5.9](https://github.com/dx9901mk5/DX-Car-Launcher/releases/tag/root-helper-v1.5.9) · 2026-12-04
 
 ### DX-Car Root 輔助 App v1.5.9 (versionCode 26)
