@@ -2,6 +2,17 @@
 
 主啟動器請由 [Google Play](https://play.google.com/store/apps/details?id=com.dxcar.launcher) 取得；Root 輔助 App APK 請見 [Releases](https://github.com/dx9901mk5/DX-Car-Launcher/releases)。
 
+## [root-helper-v1.5.13](https://github.com/dx9901mk5/DX-Car-Launcher/releases/tag/root-helper-v1.5.13) · 2026-12-06
+
+### DX-Car Root 輔助 App v1.5.13 (versionCode 30)
+
+### 更新重點 / What's New
+1. **修正輔助 App 閃退**：頁面內容剛好不需要捲動時，捲動條計算出錯會讓 App 關閉。
+2. **診斷紀錄的「系統紀錄」段不再是空的**：之後寄出的診斷 Log 會包含方案 B 的視窗紀錄，定位資訊仍會濾掉。
+
+- Fixed a crash of the helper app when a page did not need to scroll.
+- The system log section of the diagnostic report is no longer empty. Location lines are still left out.
+
 ## [root-helper-v1.5.12](https://github.com/dx9901mk5/DX-Car-Launcher/releases/tag/root-helper-v1.5.12) · 2026-12-04
 
 ### DX-Car Root 輔助 App v1.5.12 (versionCode 29)
