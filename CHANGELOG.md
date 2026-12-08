@@ -2,6 +2,15 @@
 
 主啟動器請由 [Google Play](https://play.google.com/store/apps/details?id=com.dxcar.launcher) 取得；Root 輔助 App APK 請見 [Releases](https://github.com/dx9901mk5/DX-Car-Launcher/releases)。
 
+## [root-helper-v1.5.14](https://github.com/dx9901mk5/DX-Car-Launcher/releases/tag/root-helper-v1.5.14) · 2026-12-08
+
+### DX-Car Root 輔助 App v1.5.14 (versionCode 31)
+
+### 更新重點 / What's New
+1. **開機時方案 B 排版更快、不再亂跳**：開機 3 分鐘內不再預先開啟第二介面的 App（盒子開機時記憶體吃緊，預開的 App 會被系統關掉，只造成多一次跳窗）；等待新視窗的時間拉長，Google 地圖不再因為啟動太慢退回有黑邊的視窗模式。盒子實測，開機排好方案 B 由約 20 秒縮短到約 10 秒。
+
+- Faster, steadier Plan B layout after boot: no warm-up of the second page's apps in the first 3 minutes (the box closed them again for lack of memory), and a longer wait for new windows so Google Maps no longer falls back to a window with a gap above it. On the test box the layout after boot went from about 20 to about 10 seconds.
+
 ## [root-helper-v1.5.13](https://github.com/dx9901mk5/DX-Car-Launcher/releases/tag/root-helper-v1.5.13) · 2026-12-06
 
 ### DX-Car Root 輔助 App v1.5.13 (versionCode 30)
