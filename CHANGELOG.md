@@ -2,6 +2,15 @@
 
 主啟動器請由 [Google Play](https://play.google.com/store/apps/details?id=com.dxcar.launcher) 取得；Root 輔助 App APK 請見 [Releases](https://github.com/dx9901mk5/DX-Car-Launcher/releases)。
 
+## [root-helper-v1.5.15](https://github.com/dx9901mk5/DX-Car-Launcher/releases/tag/root-helper-v1.5.15) · 2026-12-10
+
+### DX-Car Root 輔助 App v1.5.15 (versionCode 32)
+
+### 更新重點 / What's New
+1. **安裝檔大幅縮小**：開啟程式碼最佳化與資源精簡，由約 43 MB 降到約 2.7 MB，功能不變。
+
+- Much smaller download: code optimisation and resource shrinking bring the APK from about 43 MB to about 2.7 MB. No change in features.
+
 ## [root-helper-v1.5.14](https://github.com/dx9901mk5/DX-Car-Launcher/releases/tag/root-helper-v1.5.14) · 2026-12-08
 
 ### DX-Car Root 輔助 App v1.5.14 (versionCode 31)
