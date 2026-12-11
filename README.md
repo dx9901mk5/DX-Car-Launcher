@@ -2,35 +2,35 @@
 
 <img src="play_store_assets/feature_graphic_1024x500.png" alt="DX-Car Launcher Feature Graphic" width="100%" />
 
-# DX-Car Launcher (`v1.9.7`)
+# DX-Car Launcher (`v1.9.29`)
 
 **專為橫向平板與 Android AI Box 車機盒打造的 Android Auto (Coolwalk) 風格車載啟動器 ＋ 手機遠端觸控／來電訊息同步橋接**
 
 **An Android Auto (Coolwalk) Inspired Car Launcher for Landscape Tablets & Android AI Box Head Units — with Smartphone Remote Touchpad & Live Call/Message Sync**
 
-[![Google Play Closed Testing](https://img.shields.io/badge/Google%20Play-Closed%20Testing%20v1.9.7-34A853?style=for-the-badge&logo=google-play&logoColor=white)](https://play.google.com/store/apps/details?id=com.dxcar.launcher)
+[![Google Play](https://img.shields.io/badge/Google%20Play-v1.9.29-34A853?style=for-the-badge&logo=google-play&logoColor=white)](https://play.google.com/store/apps/details?id=com.dxcar.launcher)
 [![Languages](https://img.shields.io/badge/Languages-%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87%20%7C%20%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87%20%7C%20English%20%7C%20%E6%97%A5%E6%9C%AC%E8%AA%9E-1A73E8?style=for-the-badge)](#)
 
-[繁體中文說明](#-繁體中文說明) • [English Documentation](#-english-documentation) • [Google Play 下載三步驟](#-google-play-下載與封閉測試三步驟--google-play-3-step-install) • [畫面預覽 Screenshots](#-畫面預覽--screenshots) • [更新進度 Changelog](CHANGELOG.md)
+[繁體中文說明](#-繁體中文說明) • [English Documentation](#-english-documentation) • [Google Play 下載](#-google-play-下載--install-from-google-play) • [畫面預覽 Screenshots](#-畫面預覽--screenshots) • [更新進度 Changelog](CHANGELOG.md)
 
 </div>
 
 ---
 
-## 📱 Google Play 下載與封閉測試三步驟 / Google Play 3-Step Install
+## 📱 Google Play 下載 / Install from Google Play
+
+👉 **[play.google.com/store/apps/details?id=com.dxcar.launcher](https://play.google.com/store/apps/details?id=com.dxcar.launcher)**
+
+**適合裝置 / Made for**
+- 自有 Android 系統的車機 / Cars with a built-in Android head unit
+- Android 車機盒（AI Box） / Android AI Boxes
+- 當導航用的橫向平板 / Landscape tablets used for navigation
 
 > ⚠️ **裝置定位說明 / Device Role Notice**  
-> **繁體中文**：本 App **專為橫向平板與車機（Android AI Box）打造**。安裝於直向手機時會自動進入「**手機遠端控制介面**」（藍牙／Wi-Fi 觸控板、來電與訊息同步），**不建議將手機端作為一般手機桌面啟動器使用**。  
-> **English**: DX-Car Launcher is **purpose-built for landscape tablets and Android AI Box car displays**. On smartphones, it automatically launches in **Phone Companion Mode** (remote touchpad + call/message sync) rather than replacing your phone's home launcher.
+> **繁體中文**：本 App **專為橫向平板與車機打造**。安裝於直向手機時會自動進入「**手機遠端控制介面**」（觸控板、來電與訊息同步），不作為手機桌面使用。  
+> **English**: Purpose-built for landscape tablets and Android car displays. On a phone it opens in **Phone Companion Mode** (remote touchpad + call/message sync).
 
-請依序完成以下 **三個步驟** 即可透過 Google Play 商店下載並自動接收更新：  
-Follow these **3 steps** to join the closed test and install directly from Google Play:
-
-| 步驟 / Step | 說明（繁體中文） | Description (English) | 連結 / Link |
-| :---: | :--- | :--- | :--- |
-| **1** | **加入 DX Google 測試群組**（點擊「加入群組」） | **Join the DX Google Testing Group** | 👉 [groups.google.com/g/dx-file-manager-testers](https://groups.google.com/g/dx-file-manager-testers) |
-| **2** | **申請成為 Google Play 測試人員**（點「成為測試人員」） | **Opt-in as a Google Play Tester** | 👉 [play.google.com/apps/testing/com.dxcar.launcher](https://play.google.com/apps/testing/com.dxcar.launcher) |
-| **3** | **前往 Google Play 商店下載安裝** | **Download & Install on Google Play** | 👉 [play.google.com/store/apps/details?id=com.dxcar.launcher](https://play.google.com/store/apps/details?id=com.dxcar.launcher) |
+7 天全功能免費試用，之後一次買斷，沒有訂閱。 / 7-day full trial, then a one-time purchase. No subscription.
 
 ---
 
@@ -42,6 +42,7 @@ Follow these **3 steps** to join the closed test and install directly from Googl
 > - **English**: The Play Store version of `DX-Car Launcher` contains zero root (`su`) code. On rooted head units (e.g., Magisk), install the standalone **DX-Car Root Helper APK** from GitHub Releases to unlock Plan B features, automatic GitHub self-updates, 60Hz feasibility checks, diagnostic log export to `dx9901mk5@gmail.com`, and OEM OTA interception.
 
 - 👉 **GitHub 輔助 APK 下載 / Download Root Helper APK**：[github.com/dx9901mk5/DX-Car-Launcher/releases](https://github.com/dx9901mk5/DX-Car-Launcher/releases)（請下載 `DX-Car-Root-Helper-v*.apk`，目前最新 `v1.5.15`）
+- ⚙️ App 內「設定」就有 GitHub 入口；輔助 APK **僅適合已取得 Root 的車機系統**，沒有 Root 請使用方案 A（Google Play 版即可）。 / The GitHub link is inside the app's Settings. The helper APK is **only for rooted car systems**; without root, use Plan A from Google Play.
 - 📌 本 GitHub 僅發布更新說明與輔助 App APK，不提供原始碼。 / This repository publishes release notes and the Root Helper APK only; no source code.
 
 ---
