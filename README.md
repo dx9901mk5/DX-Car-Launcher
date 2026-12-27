@@ -2,13 +2,13 @@
 
 <img src="play_store_assets/feature_graphic_1024x500.png" alt="DX-Car Launcher Feature Graphic" width="100%" />
 
-# DX-Car Launcher (`v1.9.29`)
+# DX-Car Launcher
 
 **專為橫向平板與 Android AI Box 車機盒打造的 Android Auto (Coolwalk) 風格車載啟動器 ＋ 手機遠端觸控／來電訊息同步橋接**
 
 **An Android Auto (Coolwalk) Inspired Car Launcher for Landscape Tablets & Android AI Box Head Units — with Smartphone Remote Touchpad & Live Call/Message Sync**
 
-[![Google Play](https://img.shields.io/badge/Google%20Play-v1.9.29-34A853?style=for-the-badge&logo=google-play&logoColor=white)](https://play.google.com/store/apps/details?id=com.dxcar.launcher)
+[![Google Play](https://img.shields.io/badge/Google%20Play-Download-34A853?style=for-the-badge&logo=google-play&logoColor=white)](https://play.google.com/store/apps/details?id=com.dxcar.launcher)
 [![Languages](https://img.shields.io/badge/Languages-%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87%20%7C%20%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87%20%7C%20English%20%7C%20%E6%97%A5%E6%9C%AC%E8%AA%9E-1A73E8?style=for-the-badge)](#)
 
 [繁體中文說明](#-繁體中文說明) • [English Documentation](#-english-documentation) • [Google Play 下載](#-google-play-下載--install-from-google-play) • [畫面預覽 Screenshots](#-畫面預覽--screenshots) • [更新進度 Changelog](CHANGELOG.md)
@@ -47,13 +47,15 @@
 
 ---
 
-## 🎬 實機功能演示影片 / Demo Video (YouTube)
+## 🎬 功能示範影片 / Demo Video (YouTube)
 
-[![Watch DX-Car Launcher Demo on YouTube](https://img.youtube.com/vi/vCQj7nQV7m8/maxresdefault.jpg)](https://youtu.be/vCQj7nQV7m8)
+| 繁體中文 | English |
+|:---:|:---:|
+| [![DX-Car Launcher 示範影片](https://img.youtube.com/vi/VtdL7lUPvoU/hqdefault.jpg)](https://youtu.be/VtdL7lUPvoU) | [![DX-Car Launcher demo video](https://img.youtube.com/vi/WC1BM70pHaQ/hqdefault.jpg)](https://youtu.be/WC1BM70pHaQ) |
+| [在 YouTube 觀看](https://youtu.be/VtdL7lUPvoU) | [Watch on YouTube](https://youtu.be/WC1BM70pHaQ) |
 
-- **YouTube 觀看連結 / Watch on YouTube**：👉 [https://youtu.be/vCQj7nQV7m8](https://youtu.be/vCQj7nQV7m8)
-- **繁體中文說明**：展示 10 吋車機平板分割首頁（70% 即時路況地圖 ＋ YouTube Music 預設控制與封面交換）、手機端即時推播測試通知至車機橫幅、手機 100% 純黑 OLED 遠端滑鼠觸控板操作車機 3D 游標、大圖示 App 選單、AOSP 分屏設定與語系切換介面。
-- **English Description**: Demonstrates the 10-inch tablet/car split dashboard (70% live traffic map + YouTube Music card & pane swap), live smartphone-to-car notification banner sync, 100% pure-black OLED remote touchpad driving the 3D car cursor, large-icon app drawer, AOSP split-screen setup, and instant UI language switching.
+- **繁體中文說明**：新介面示範（v1.9.63）：地圖＋音樂首頁、內建導航、手機訊息與來電、App 清單、新設定介面與心智圖說明、平板日間畫面、手機觸控板。以模擬器錄製，資料皆為示範。
+- **English**: The new interface (v1.9.63): map and music home, built-in navigation, phone messages and calls, app list, new settings with a mind-map guide, tablet in day mode, and the phone as a touchpad. Recorded on an emulator with demo data.
 
 ---
 
