@@ -30,6 +30,7 @@ The developer does not operate any server that receives your data. Some features
 | Shared map links | Google Maps short-link service | The link you shared |
 | Embedded YouTube player | YouTube (Google) | Normal web player traffic, including what you watch or search |
 | Optional Gemini features, only if you enter your own Gemini API key | Google Gemini API | Spoken commands (as text) or text you share to the app, your current coordinates, and for voice navigation your saved Home and Work addresses |
+| The phone's network for the car during wireless Android Auto (can be turned off on the phone) | The sites the car's apps use, through your phone's mobile data | Encrypted (HTTPS) connections of the YouTube page in DX-Car, or, with the separate Root Helper app, of the car's apps. Your phone passes them on; DX-Car cannot read their content and keeps no record of them |
 | Handoff to the Google Gemini app | Google Gemini app on your device | The text or image you chose to share |
 | Update check (non-Play builds and the separate Root Helper app only) | GitHub | Version check requests |
 
