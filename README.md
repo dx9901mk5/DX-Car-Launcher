@@ -41,7 +41,7 @@
 > - **繁體中文**：主啟動器 Play 版完全不含 Root (`su`) 邏輯。若您的車機已取得 Root（例如 Magisk），可單獨安裝本 **DX-Car Root 輔助 App**（`com.dxcar.roothelper`），啟動器偵測到輔助 App 後即解鎖「方案 B」選項。輔助 App 內建 **GitHub 自動檢查與下載更新**、一鍵產生車機診斷 Log 寄送 `dx9901mk5@gmail.com`、60Hz 能力檢測與設定、方案 B 介面客製化（UI 0/1/2 與 Dock 常駐右移不重疊）及原廠 OTA App 攔截。  
 > - **English**: The Play Store version of `DX-Car Launcher` contains zero root (`su`) code. On rooted head units (e.g., Magisk), install the standalone **DX-Car Root Helper APK** from GitHub Releases to unlock Plan B features, automatic GitHub self-updates, 60Hz feasibility checks, diagnostic log export to `dx9901mk5@gmail.com`, and OEM OTA interception.
 
-- 👉 **GitHub 輔助 APK 下載 / Download Root Helper APK**：[github.com/dx9901mk5/DX-Car-Launcher/releases](https://github.com/dx9901mk5/DX-Car-Launcher/releases)（請下載 `DX-Car-Root-Helper-v*.apk`，目前最新 `v1.5.15`）
+- 👉 **GitHub 輔助 APK 下載 / Download Root Helper APK**：[github.com/dx9901mk5/DX-Car-Launcher/releases](https://github.com/dx9901mk5/DX-Car-Launcher/releases)（請下載 `DX-Car-Root-Helper-v*.apk`，目前最新 `v1.5.19`）
 - ⚙️ App 內「設定」就有 GitHub 入口；輔助 APK **僅適合已取得 Root 的車機系統**，沒有 Root 請使用方案 A（Google Play 版即可）。 / The GitHub link is inside the app's Settings. The helper APK is **only for rooted car systems**; without root, use Plan A from Google Play.
 - 📌 本 GitHub 僅發布更新說明與輔助 App APK，不提供原始碼。 / This repository publishes release notes and the Root Helper APK only; no source code.
 
@@ -59,17 +59,53 @@
 
 ## 📸 畫面預覽 / Screenshots
 
-| 第一介面：地圖 ＋ 天氣音樂捷徑 (Page 1 Split) | 即時路況圖層與夜間模式 (Map Layers & Night Mode) |
-| :---: | :---: |
-| <img src="play_store_assets/screenshots/tablet_car/01_car_home_plan_a.png" width="420" /> | <img src="play_store_assets/screenshots/tablet_car/04_car_map_layers_traffic.png" width="420" /> |
+### 繁體中文
 
-| 車機通知橫幅與快速回覆 (Car Notification Sync) | 四語系設定與雙模式 (4-Language Settings) |
+| 地圖＋媒體首頁 | 內建導航 |
 | :---: | :---: |
-| <img src="play_store_assets/screenshots/tablet_car/02_car_notification_from_phone.png" width="420" /> | <img src="play_store_assets/screenshots/tablet_car/06_car_settings_multilang.png" width="420" /> |
+| <img src="play_store_assets/screenshots/zh-TW/01_home.jpg" alt="地圖＋媒體首頁" width="420" /> | <img src="play_store_assets/screenshots/zh-TW/02_nav.jpg" alt="內建導航" width="420" /> |
 
-| 手機端：遠端滑鼠觸控板與媒體控制 (Phone Remote Touchpad) | |
+| 手機訊息通知與快速回覆 | 白天模式 |
 | :---: | :---: |
-| <img src="play_store_assets/screenshots/phone/02_phone_remote_touchpad_oled.png" width="240" /> | |
+| <img src="play_store_assets/screenshots/zh-TW/03_msg.jpg" alt="手機訊息通知與快速回覆" width="420" /> | <img src="play_store_assets/screenshots/zh-TW/04_day.jpg" alt="白天模式" width="420" /> |
+
+| 新設定介面：外觀 | 新設定介面：手機與通知 |
+| :---: | :---: |
+| <img src="play_store_assets/screenshots/zh-TW/05_look.jpg" alt="新設定介面：外觀" width="420" /> | <img src="play_store_assets/screenshots/zh-TW/06_alerts.jpg" alt="新設定介面：手機與通知" width="420" /> |
+
+| 說明心智圖 | App 清單 |
+| :---: | :---: |
+| <img src="play_store_assets/screenshots/zh-TW/07_guide.jpg" alt="說明心智圖" width="420" /> | <img src="play_store_assets/screenshots/zh-TW/08_apps.jpg" alt="App 清單" width="420" /> |
+
+**手機端**
+
+| 連線 | 通知 | 觸控板設定 | 全螢幕觸控板 |
+| :---: | :---: | :---: | :---: |
+| <img src="play_store_assets/screenshots/zh-TW/09_plink.jpg" alt="連線" width="200" /> | <img src="play_store_assets/screenshots/zh-TW/10_palerts.jpg" alt="通知" width="200" /> | <img src="play_store_assets/screenshots/zh-TW/11_ptouch.jpg" alt="觸控板設定" width="200" /> | <img src="play_store_assets/screenshots/zh-TW/12_ppad.jpg" alt="全螢幕觸控板" width="200" /> |
+
+### English
+
+| Map and Media Home | Built-in Navigation |
+| :---: | :---: |
+| <img src="play_store_assets/screenshots/en-US/01_home.jpg" alt="Map and Media Home" width="420" /> | <img src="play_store_assets/screenshots/en-US/02_nav.jpg" alt="Built-in Navigation" width="420" /> |
+
+| Phone Messages and Quick Reply | Day Mode |
+| :---: | :---: |
+| <img src="play_store_assets/screenshots/en-US/03_msg.jpg" alt="Phone Messages and Quick Reply" width="420" /> | <img src="play_store_assets/screenshots/en-US/04_day.jpg" alt="Day Mode" width="420" /> |
+
+| New Settings: Look | New Settings: Phone and Alerts |
+| :---: | :---: |
+| <img src="play_store_assets/screenshots/en-US/05_look.jpg" alt="New Settings: Look" width="420" /> | <img src="play_store_assets/screenshots/en-US/06_alerts.jpg" alt="New Settings: Phone and Alerts" width="420" /> |
+
+| Guide as a Mind Map | App List |
+| :---: | :---: |
+| <img src="play_store_assets/screenshots/en-US/07_guide.jpg" alt="Guide as a Mind Map" width="420" /> | <img src="play_store_assets/screenshots/en-US/08_apps.jpg" alt="App List" width="420" /> |
+
+**Phone**
+
+| Link | Alerts | Touchpad Settings | Full-Screen Touchpad |
+| :---: | :---: | :---: | :---: |
+| <img src="play_store_assets/screenshots/en-US/09_plink.jpg" alt="Link" width="200" /> | <img src="play_store_assets/screenshots/en-US/10_palerts.jpg" alt="Alerts" width="200" /> | <img src="play_store_assets/screenshots/en-US/11_ptouch.jpg" alt="Touchpad Settings" width="200" /> | <img src="play_store_assets/screenshots/en-US/12_ppad.jpg" alt="Full-Screen Touchpad" width="200" /> |
 
 ---
 
