@@ -52,8 +52,8 @@
 [![Watch DX-Car Launcher Demo on YouTube](https://img.youtube.com/vi/vCQj7nQV7m8/maxresdefault.jpg)](https://youtu.be/vCQj7nQV7m8)
 
 - **YouTube 觀看連結 / Watch on YouTube**：👉 [https://youtu.be/vCQj7nQV7m8](https://youtu.be/vCQj7nQV7m8)
-- **繁體中文說明**：展示 10 吋車機平板分割首頁（70% 即時路況地圖 ＋ YouTube Music 預設控制與封面交換）、手機端即時推播測試通知至車機橫幅、手機 100% 純黑 OLED 遠端滑鼠觸控板操作車機 3D 游標、大圖示 App 選單、AOSP 分屏設定與四語系切換介面。
-- **English Description**: Demonstrates the 10-inch tablet/car split dashboard (70% live traffic map + YouTube Music card & pane swap), live smartphone-to-car notification banner sync, 100% pure-black OLED remote touchpad driving the 3D car cursor, large-icon app drawer, AOSP split-screen setup, and instant 4-language UI switching.
+- **繁體中文說明**：展示 10 吋車機平板分割首頁（70% 即時路況地圖 ＋ YouTube Music 預設控制與封面交換）、手機端即時推播測試通知至車機橫幅、手機 100% 純黑 OLED 遠端滑鼠觸控板操作車機 3D 游標、大圖示 App 選單、AOSP 分屏設定與語系切換介面。
+- **English Description**: Demonstrates the 10-inch tablet/car split dashboard (70% live traffic map + YouTube Music card & pane swap), live smartphone-to-car notification banner sync, 100% pure-black OLED remote touchpad driving the 3D car cursor, large-icon app drawer, AOSP split-screen setup, and instant UI language switching.
 
 ---
 
@@ -128,8 +128,8 @@
 4. **智慧常駐 Dock 與全螢幕避讓**
    - 依螢幕解析度與 DPI 自動配置駕駛側直立 Dock 或底部橫向 Dock，支援左／右駕鏡像、最近使用 App 同步、返回／多工複合鍵，以及開啟全螢幕第三方 App 時自動收合為透明邊緣拉條。
 
-5. **四語系即時切換 ＋ 日夜雙模式 ＋ 設定備份還原**
-   - **四語系 UI**：繁體中文、簡體中文、English、日本語，無須重啟 App 即時生效。
+5. **九種語言即時切換 ＋ 日夜雙模式 ＋ 設定備份還原**
+   - **九種介面語言**：繁體中文、簡體中文、English、日本語、한국어、Español、Português (Brasil)、Deutsch、Français，無須重啟 App 即時生效。
    - **4 套主題風格 × 5 種日夜切換**：包含自訂時間、GPS 離線 NOAA 日出日落計算、跟隨系統、固定白天／夜晚。
    - **設定備份與還原（`v1.7.5` 新增）**：可自訂預設備份檔名，一鍵選擇 **備份至本機（`.json`）** 或 **開啟 Google 雲端硬碟 App 上傳**，換機或重裝隨時一鍵還原。
 
@@ -170,8 +170,8 @@
 4. **Adaptive Persistent Dock & Fullscreen Auto-Collapse**
    - Automatically places a driver-side vertical rail or bottom horizontal bar based on display DPI, with LHD/RHD mirroring, recent apps sync, Back/Recents combo button, and an auto-collapsing edge handle over fullscreen apps.
 
-5. **4-Language UI + Day/Night Engine + Backup & Restore**
-   - **Instant 4-Language Switching**: Traditional Chinese (`繁體中文`), Simplified Chinese (`简体中文`), `English`, and `日本語`.
+5. **9-Language UI + Day/Night Engine + Backup & Restore**
+   - **Instant Switching Between 9 Languages**: Traditional Chinese (`繁體中文`), Simplified Chinese (`简体中文`), `English`, `日本語`, `한국어`, `Español`, `Português (Brasil)`, `Deutsch`, and `Français`.
    - **4 Visual Themes × 5 Day/Night Modes**: Custom schedule, offline GPS NOAA sunrise/sunset calculation, system follow, force day, or force night.
    - **Settings Backup & Restore (`v1.7.5`)**: Set a custom default filename, save `.json` backups **locally** or **open the Google Drive App to upload**, and restore all settings in one tap.
 
